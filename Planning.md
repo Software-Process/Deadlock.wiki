@@ -1,4 +1,5 @@
-Main features (2st sprint)
+Main features (2nd sprint)
+
 3 pages: Main page, ask a question page, individual question page.
  
 1. Ability to post a query (question), button on the main page, redirect to “ask a question.”
@@ -16,7 +17,6 @@ Secondary Features (3rd sprint+)
 1. Ability to include keywords with a question.
 2. Searching the website by keyword.
 3. Registration page.
-4.
 
 Long-term
 
