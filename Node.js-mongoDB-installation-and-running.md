@@ -16,9 +16,8 @@ Note: In the programming state (">"), it is possible to run JavaScript code. How
 2. Click the "Community Server" tab 
 3. Download and install the current stable release (3.6.2) package
 
-## During installation
-* Note where MongoDB is being installed (It will most likely install in the C drive unless specified)
-* Ensure that MongoDB Compass Community
+** Installation Notes
+Note where MongoDB is being installed (It will most likely install in the C drive unless specified) and ensure that MongoDB Compass Community is also installed.
 
 MongoDB Compass Community is a program that organizes a database and allows us to see the content of the database. 
 
