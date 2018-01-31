@@ -16,13 +16,15 @@ Note: In the programming state (">"), it is possible to run JavaScript code. How
 2. Click the "Community Server" tab 
 3. Download and install the current stable release (3.6.2) package
 
-** Installation Notes
-Note where MongoDB is being installed (It will most likely install in the C drive unless specified) and ensure that MongoDB Compass Community is also installed.
+### Installation Notes
+* Note where MongoDB is being installed (It will most likely install in the C drive unless specified) 
 
-MongoDB Compass Community is a program that organizes a database and allows us to see the content of the database. 
+* Ensure that MongoDB Compass Community is also installed, it is a GUI program that organizes a database and allows us to see the content of the database. 
+
+* Create an empty directory in C:\data\db
 
 # Installing MongoDB driver using Node
-1. Once Node.js and MongoDB have been installed, open the terminal
+1. Once Node.js and MongoDB have been installed, open the terminal, and navigate to the root directory of the project, should be the same directory with the main node.js file (should be app.js)
 2. Type "node install mongodb"
 
 This will install the official MongoDB driver into the directory
