@@ -11,7 +11,7 @@ _In order to run and use a MongoDB database, Node.Js and MongoDB must be install
 Note: In the programming state (">"), it is possible to run JavaScript code. However, it is not meant to be used as an editor. 
 
 # Downloading MongoDB
-![](https://imgur.com/a/1T1PM)
+![](https://i.imgur.com/3um46U9.png)
 1. MongoDB can be downloaded from https://www.mongodb.com/download-center#community
 2. Click the "Community Server" tab 
 3. Download and install the current stable release (3.6.2) package
