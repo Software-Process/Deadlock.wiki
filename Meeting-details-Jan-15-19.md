@@ -1,3 +1,5 @@
+Planning:
+
 Main features (2nd sprint)
 
 3 pages: Main page, ask a question page, individual question page.
