@@ -7,30 +7,21 @@
 Main features (2nd sprint)
 
 3 pages: Main page, ask a question page, individual question page.
-
 Ability to post a query (question), button on the main page, redirect to “ask a question.”
-
 Ability to comment on a post (solution), individual question page.
-
 Ability to approve a solution, individual question page.
-
 Ability to upvote and downvote any proposed solution, individual question page.
-
 All of the questions/answers to be stored in a database, with nodeJS.
-
 Persistent user database, login and register boxes on the main page.
-
 *incorporate bootstrap, if necessary.
 
 Secondary Features (3rd sprint+)
-
 Ability to include keywords with a question.
 Searching the website by keyword.
 Registration page.
 Long-term
 
 Additional features
-
 Terms/user agreement. FAQ, About Us page. 
 ○ Ability to customize profile icon 
 ○ Ability to keep track of user score, up votes and down votes 
@@ -46,13 +37,45 @@ Terms/user agreement. FAQ, About Us page.
 • Sort solutions with the highest solution up votes at the top 
 • Pin 📍 location Google map api
 
+## January 24th:
+
+* Time: 11:00-13:00
+* Who was there: The whole team.
+* Meeting purpose: Finalizing Sprint 1 and Sprint 2 outlines.
+
+### Sprint 1 
+3 pages, the main page with a select query to the database, one with a simple text box to submit something to the database (ask), one a sample individual question page with some text. Main page will link to the others. Nothing else, just needs to show that the database works. 
+
+User stories: main page and its links (2), individual question (1), ask a question (1), bootstrap (1), database connection (2), queries (1). 
+
+Sprint 2 (skeleton of website):
+
+Website:
+index page (list of questions, “hot questions”, total score (all done using mongodb queries, bootstrap where applicable)) - 2 people.
+ask a question page (textbox, connection to add entry into database) -1 person
+individual question page (can submit a reply to a question (for example asking for clarification, a partial answer, or just a link to a tutorial), a potential answer to the question, or a reply to an answer (with pitfalls or whatnot)) -2 people
+database should have tables for questions, replies and scores. The queries for those should be written – 2 people. 
+Login box, registration page, about us, FAQ, The login functionality will be added in sprint 3, the logins/reg shouldn’t have any functionality.  -1 person
+
 ## January 29th 
-* Time: 3:40-4:00 pm.
+* Time: 15:40-16:00
 * Who was there: The whole team.
 * Meeting purpose: To clarify the plan for Sprint 1.
 
 The team went over the tasks of Sprint 1 and agreed upon them.
 Team members chose whether they wanted to work on the backend or the frontend tasks for the Sprint.
 
-***
+## January 31st 
+* Time: 10:00-11:00
+* Who was there: Dmitry, Kevin, Michael, Pierre, Suzanne, Panorea.
+* Meeting purpose: To clarify team organization.
+
+Two over-arching teams, front-end and back-end.
+Every sprint rotate team lead, and members can switch teams between sprints to make sure that everyone works with all parts of the code. 
+
+One person per meeting will take minutes to be summarized on the wiki.
+Issues will contain several tasks that can be assigned to multiple people.
+
+In the future, tasks will be created by team leads and should have an hour estimate.
+User stories should be created by the Scrum lord, and edited by the team leads. 
 
