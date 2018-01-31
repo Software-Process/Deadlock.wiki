@@ -5,7 +5,7 @@
 * Detailed individual question page
 * Ask a question page
 * Header, footer
-* Registration page (optimal) 
+* Registration page (optional) 
 
 
 ### Back end (Vineet Susanne George) 
