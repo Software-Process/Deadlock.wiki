@@ -1,16 +1,17 @@
 _In order to run and use a MongoDB database, Node.Js and MongoDB must be installed._
 # Downloading Node.Js
 1. Node.js can be downloaded from https://nodejs.org/en/
-2. Download the version recommended for your OS (For Windows x64 it is currently 8.9.4 LTS)
+2. Download the version recommended for your OS (For 64-bit Windows it is currently 8.9.4 LTS.) 
 3. Install Node.js
 
 ## Verify that Node.js has installed correctly
-1. Open the terminal
+1. Open the terminal (Start -> Run and type "cmd")
 2. Type "node". If the terminal enters into a programming state (i.e. it shows '>'), then Node has successfully been installed
 
 Note: In the programming state (">"), it is possible to run JavaScript code. However, it is not meant to be used as an editor. 
 
 # Downloading MongoDB
+![](https://imgur.com/a/1T1PM)
 1. MongoDB can be downloaded from https://www.mongodb.com/download-center#community
 2. Click the "Community Server" tab 
 3. Download and install the current stable release (3.6.2) package
