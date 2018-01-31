@@ -1,7 +1,5 @@
 # Task breakdown Sprint 1.
 
-## Please note down your name here AND create the related issue (user story). 
-
 ### Front end (Kevin Pierre Michael Panorea) 
 * Home page
 * Detailed individual question page
