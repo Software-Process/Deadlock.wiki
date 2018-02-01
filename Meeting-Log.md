@@ -67,7 +67,7 @@ Team members chose whether they wanted to work on the backend or the frontend ta
 
 ## January 31st 
 * Time: 10:00-11:00
-* Who was there: Dmitry, Kevin, Michael, Pierre, Suzanne, Panorea.
+* Who was there: Dmitry, Kevin, Michael, Pierre, Suzanne, Panorea. (Vineet and Georgik could not attend due to scheduled co-op interviews)
 * Meeting purpose: To clarify team organization.
 
 Two over-arching teams, front-end and back-end.
