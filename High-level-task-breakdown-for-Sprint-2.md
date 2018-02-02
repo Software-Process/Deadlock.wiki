@@ -7,6 +7,7 @@
 * Registration page with login box, about us, FAQ, The login functionality itself will be added in sprint 3. 
 
 ### Back end (members TBD) 
+* Establish a connection between static html files with MongoDB database
 * Database should have tables for questions, replies and scores. The queries for those should be written.
 
 ### Documentation 
