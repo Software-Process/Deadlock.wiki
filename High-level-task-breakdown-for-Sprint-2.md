@@ -1,6 +1,6 @@
 # Task breakdown Sprint 2.
 
-### Front end (Pierre, ) 
+### Front end (Pierre, Panorea, Kevin, Michael) 
 * Index page (list of questions, “hot questions”, total score (all done using mongodb queries, bootstrap where applicable))
 * Ask a question page (textbox, connection to add entry into database)
 * Individual question page (can submit a reply to a question (for example asking for clarification, a partial answer, or just a link to a tutorial), a potential answer to the question, or a reply to an answer (with pitfalls
