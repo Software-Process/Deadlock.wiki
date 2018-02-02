@@ -9,6 +9,7 @@
 ### Back end (members TBD) 
 * Establish a connection between static html files with MongoDB database
 * Database should have tables for questions, replies and scores. The queries for those should be written.
+* Initial implementation of Travis CI
 
 ### Documentation 
 * As needed, written by those who wrote the code. 
