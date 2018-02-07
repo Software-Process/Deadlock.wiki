@@ -79,3 +79,27 @@ Issues will contain several tasks that can be assigned to multiple people.
 In the future, tasks will be created by team leads and should have an hour estimate.
 User stories should be created by the Scrum master, and edited by the team leads. 
 
+## February 2nd 
+* Time: 11:15-11:45
+* Who was there: The whole team
+* Meeting purpose: Sprint 1 recap meeting.
+
+High-level review of Sprint 1, related to team functioning, areas to improve and adjustments following meeting with customer. 
+Going over comments by the customer, reviewing documentation procedures. 
+
+## February 7th
+* Time: 10:15-11:45
+* Who was there: The whole team
+* Meeting purpose: Sprint 2 detailed task assignment, Sprint 1 grading review. 
+
+Reviewing the areas to improved following reception of Sprint 1 grade. 
+
+Database (mongoDB) should be accessed using Express.
+Travis CI should be functional.
+
+Database access requires questions to be in a form and use a submit function (GET/POST)
+Front end query linking details
+* ask a question: tags, question type (API, html, code formatting...)
+* Index page: formatting data returned by database (ID as link, score)
+* individual question: formatting data returned by database (detailed info) 
+
