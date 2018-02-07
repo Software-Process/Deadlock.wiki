@@ -77,5 +77,5 @@ One person per meeting will take minutes to be summarized on the wiki.
 Issues will contain several tasks that can be assigned to multiple people.
 
 In the future, tasks will be created by team leads and should have an hour estimate.
-User stories should be created by the Scrum lord, and edited by the team leads. 
+User stories should be created by the Scrum master, and edited by the team leads. 
 
