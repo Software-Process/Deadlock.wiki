@@ -3,8 +3,8 @@
 ### Front end (Vineet) 
 * Functioning registration and login pages. 
 
-### Back end ()
-* 
+### Back end (Michael)
+* Comment support. 
 
 ### Documentation 
 * As needed, written by those who wrote the code. 
