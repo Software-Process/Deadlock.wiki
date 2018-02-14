@@ -115,7 +115,7 @@ Question schema should be a nested list with a list of replies and scores.
 
 Sprint 3 should have code refactoring, login/registration system and user profile. 
 
-## February 9th
+## February 14th
 
 * Time: 10:15-11:15
 * Who was there: Dmitry, Vineet, Kevin, Pierre, Panorea, Suzanne (Georgik and Michael had rescheduled classes)
