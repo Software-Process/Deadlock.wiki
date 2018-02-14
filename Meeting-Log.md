@@ -114,3 +114,17 @@ Voting should be done in the same way.
 Question schema should be a nested list with a list of replies and scores. 
 
 Sprint 3 should have code refactoring, login/registration system and user profile. 
+
+## February 9th
+
+* Time: 10:15-11:15
+* Who was there: Dmitry, Vineet, Kevin, Pierre, Panorea, Suzanne (Georgik and Michael had rescheduled classes)
+* Meeting purpose: Sprint 3 task assignment.
+
+2 teams, focus on back-end functionality.
+
+2 people front end, code refactroing and userpage presentation.
+6 people back end, user profile, login, registration and testing.
+login should be done with a header reminder to the user and storing already answered questions.
+user profile front-end and back-end should work close together, as it is the biggest part of sprint 3 and has mutliple layers of functionality. 
+Code refactoring is necessary due to different coding styles, unused dependencies and comments. 
