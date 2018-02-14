@@ -104,3 +104,13 @@ Front end query linking details
 * individual question: formatting data returned by database (detailed info) 
 
 ## February 9th
+
+* Time: 10:15-11:00
+* Who was there: The whole team
+* Meeting purpose: Finalizing Sprint 2, preparing Sprint 3 task assignment from the backlog.
+
+Question/answer submission should be done through a modified HTTP (POST into PATCH) request.
+Voting should be done in the same way. 
+Question schema should be a nested list with a list of replies and scores. 
+
+Sprint 3 should have code refactoring, login/registration system and user profile. 
