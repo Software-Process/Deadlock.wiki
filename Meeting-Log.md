@@ -1,3 +1,6 @@
+
+
+
 ## January 19th:
 
 * Time: 11:00-13:00
@@ -126,5 +129,13 @@ Sprint 3 should have code refactoring, login/registration system and user profil
 2 people front end, code refactroing and userpage presentation.
 6 people back end, user profile, login, registration and testing.
 login should be done with a header reminder to the user and storing already answered questions.
-user profile front-end and back-end should work close together, as it is the biggest part of sprint 3 and has mutliple layers of functionality. 
+The questions should be sorted whenever the user looks for specific tags.
+The user should also have a reputation tracker associated with the account.
+The search results should search for tags and keywords.
+The user should be able to modify the profile's information.
+There should be a test to verify the functionality of the website.
+Once the user logs in, the website should remember of which user it is logged into.
+user profile front-end and back-end should work close together, as it is the biggest part of sprint 3 (making the link between the website and the database) and has mutliple layers of functionality. 
 Code refactoring is necessary due to different coding styles, unused dependencies and comments. 
+The front-end team is now changed to Dmitry, Vineet, Suzanne and Georgik.
+The back-end team is now changed to Pierre, Panorea, Michael and Kevin.
