@@ -125,9 +125,7 @@ Sprint 3 should have code refactoring, login/registration system and user profil
 * Meeting purpose: Sprint 3 task assignment.
 
 2 teams, focus on back-end functionality.
-
 2 people front end, code refactroing and userpage presentation.
-
 6 people back end, user profile, login, registration and testing.
 
 login should be done with a header reminder to the user and storing already answered questions.
@@ -141,3 +139,41 @@ user profile front-end and back-end should work close together, as it is the big
 Code refactoring is necessary due to different coding styles, unused dependencies and comments. 
 The front-end team is now changed to Dmitry, Vineet, Suzanne and Georgik.
 The back-end team is now changed to Pierre, Panorea, Michael and Kevin.
+
+## February 28th
+
+* Time: 10:15-10:35
+* Who was there: Everyone
+* Meeting purpose: Clarify some Sprint 3 tasks, start Sprint 4 task discussion.
+
+User profile should have 2 separate pages, the main page and the user page. 
+Testing should focus on server responses to queries.
+Sprint 4 should include searching questions and answers. 
+
+## March 2nd
+
+* Time: 10:15-11:30
+* Who was there: Everyone
+* Meeting purpose: Post-meeting with TA discussion, finalize Sprint 3 assigned tasks, discuss encountered issues, discuss Sprint 4 feature list. 
+
+Testing framework should be switched from Jasmine/Karma to Mocha, to make debugging easier, and ensure that less middleware is used where appropriate. 
+Login functionality should be done with Passport, an appropriate Node.js package.
+
+Sprint 4:
+
+Different types of users:
+- Admin, can create and delete users, switch roles of users, delete questions and answers.
+- Moderator, can edit questions and answers.
+- Recruiter, can view a list of most experienced users per language/framework. 
+- User, can post questions, reject/accept answers, view job listings, edit profile.
+ 
+Keyword/tag implementation, include in questions and search. 
+Question body should have the option of formatting a block of text as code.
+Ability to attach files along with a question/answer. 
+Notifications for users that have posted a question, that a new answer has been submitted.
+Notifications for user that have posted an answer, that the answer has been accepted or rejected.
+
+
+
+
+
