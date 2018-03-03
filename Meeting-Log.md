@@ -127,7 +127,9 @@ Sprint 3 should have code refactoring, login/registration system and user profil
 2 teams, focus on back-end functionality.
 
 2 people front end, code refactroing and userpage presentation.
+
 6 people back end, user profile, login, registration and testing.
+
 login should be done with a header reminder to the user and storing already answered questions.
 The questions should be sorted whenever the user looks for specific tags.
 The user should also have a reputation tracker associated with the account.
