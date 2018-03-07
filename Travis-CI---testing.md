@@ -4,7 +4,6 @@
 
 * mocha
 * chai
-* chai-http
 
 #### File modifications
 
@@ -96,7 +95,17 @@ For testing functions, we must first export the functions in the Javascript file
 module.exports = {checkFilled, clear};
 ```
 
-This code will export the functions checkFilled and clear. This will allow the spec to grab those functions and tests them using this format.
+This code will export the functions checkFilled and clear. This will allow the spec to grab those functions and tests them using this format. We import these functions by using:
+
+```
+const chai = require('chai');
+var assert = chai.assert;
+var expect = require('chai').expect;
+
+var testing = require('../public/javascripts/question-prompt');
+
+```
+After importing the functions into the spec file, we are not able to test them with the following format:
 
 ```
 describe('The functions in question-propmpt', function() {
