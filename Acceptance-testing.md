@@ -12,7 +12,4 @@ The test case should also contain if possible alternate paths that the user can 
 
 There are multiple different way to represent the acceptance testing report. Down below, there is an example of a possible acceptance testing table.
 
- 
-![](http://www.softwaretestinghelp.com/wp-content/qa/uploads/2012/12/Test-case-example.jpg)
-
-reference website: http://softwaretestingfundamentals.com/acceptance-testing/
+![acceptance testing table](https://user-images.githubusercontent.com/22140953/37118522-86eee5a8-2222-11e8-99ce-6537b83e2227.png)
