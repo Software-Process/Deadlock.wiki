@@ -173,6 +173,20 @@ Ability to attach files along with a question/answer.
 Notifications for users that have posted a question, that a new answer has been submitted.
 Notifications for user that have posted an answer, that the answer has been accepted or rejected.
 
+## March 6th
+
+* Time: 15:20-16:20
+* Who was there: Everyone
+* Meeting purpose: Subject: Status of tasks and delegation of additional tasks to team members.
+
+- Kevin: Help Panorea, protected routes
+- Panorea: user profile page schema, population of data, question schema (populated from db), accepted/rejected
+- Pierre: Acceptance testing
+- Georgik: Acceptance testing
+- Vineet: Design patterns
+- Suzanne: Database unit tests and simple JavaScript tests
+- Michael: Architecture block diagram, fixing upvote/downvote bug
+- Dmitry: User stories for S3(with help from Kevin if necessary), User stories for S4, backend coding style enforcement, help Vineet, help Kevin/Panorea
 
 
 
