@@ -29,5 +29,5 @@ This shows that the user requested to see a question which informed the database
 # Command Design Pattern
  Command is a behavioral design pattern that consists of a Client, an Invoker and a Command. The client refers to the entity that is performing actions, calls or requests. The invoker represents the system which responds to the client's requests and provides a response. The command represents the client's request and consists of a single method which can be interpreted by the invoker. This design pattern is used to encapsulate all information needed to perform an action in a single method. 
 
-## How does it works?
+## How does it work?
 The command design pattern can be seen in this Q&A website where the client is the user session, the commands are the GET, POST, PATCH, PUT and DELETE HTTP requests that the user performs while navigating on the website and the invoker corresponds to the database which contains the collections of the various data types. The script (.hbs) files in the views folder consist of user interaction elements such as links and buttons that perform commands (GET, PUSH, etc) using forms that are handled by the corresponding javascript file in the routes folder.  
