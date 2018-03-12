@@ -188,6 +188,35 @@ Notifications for user that have posted an answer, that the answer has been acce
 - Michael: Architecture block diagram, fixing upvote/downvote bug
 - Dmitry: User stories for S3(with help from Kevin if necessary), User stories for S4, backend coding style enforcement, help Vineet, help Kevin/Panorea
 
+## March 9th
 
+Time: 11:25 - 12:00
+
+* Who was there: Everyone
+* Meeting purpose: Sprint 4 assignment of tasks. 
+
+- quick review of everything done in sprint 3 and the rubric to make sure all requirements are done.
+- Small discussion about the concrete plan of what will be done throughout sprint 4. 
+- Quick reminder to everyone in the meeting to take a look at the wiki to ensure the code quality is up to standard. 
+- Prioritizing: 1. Keywords and tags
+- 2. Voting
+- 3. Registration validation
+- Assigning people to tasks:
+- Quality of code: one person backend, one person front end.
+- Directory package structure: one person
+- Acceptance testing: one person
+- Quality of test code: one person
+- Enforce of planning: one person
+- Features: two backend, two front end
+- Accepting/rejecting, fix voting: Michael
+- Keywords/tags: Vineet and Pierre 
+- Unit tests: Suzanne
+- Acceptance testing: Pierre
+- Enforcement of planning/ quality of code/coding style/uml Kevin and Panorea 
+- Repo: Suzanne
+- Login validation: Dmitry
+- Notification: Dmitry
+- Job listings and rankings: georgik 
+- Questions: What should the uml look like?
 
 
