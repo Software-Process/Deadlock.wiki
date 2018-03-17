@@ -219,4 +219,28 @@ Time: 11:25 - 12:00
 - Job listings and rankings: georgik 
 - Questions: What should the uml look like?
 
+## March 16th
 
+* Who was there: Everyone
+* Subject: review sprint 3 grading
+
+Start time: 11:40
+End time:12:20
+Topic discussed:
+-code quality improvement,
+-making sure all commits are referenced
+-review of the progress of everyone
+
+-decided to remove all front end JavaScript code and making it back end
+-michael changing architectural diagram to MVC type structure
+-only testing required by Suzanne is for the node routes to make sure they are well directed
+-removing the route to questions.js, javascript front end questions-prompt.js, questionfrontend.js
+-deciding what type of UML diagram specifications are required
+- Vineet investigating dictionary implementation in schemas for tags
+-avoid to use console.log in the code of the project at pull request
+-admin exclusive access and company job pages are implemented on the website
+-a guideline for code review will be made to enforce structure
+-task of restructuring the scoring functionality of the questions assigned to Michael, testing Which object should keep track of the score either on the user schema or the question schema
+- Restricting the amount of users that can be accepted or rejected task to Michael
+- possible external user page assigned to Georgik
+- attempt to work on the notification system by Dmitry
