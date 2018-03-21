@@ -247,7 +247,7 @@ Topic discussed:
 
 ## March 19th
 
-* Who was there: * Who was there: Dmitry, Vineet, Pierre, Panorea, Suzanne, Georgik, Michael (Kevin had a ceremony to attend)
+* Who was there: Dmitry, Vineet, Pierre, Panorea, Suzanne, Georgik, Michael (Kevin had a ceremony to attend)
 * Subject: finalizing Sprint 4 tasks, last-minute adjustments  
 * Start time: 13:30
 * End time: 14:00
@@ -255,3 +255,4 @@ Topic discussed:
 - 3 user types, user, company and admin. Admin can create and approve company accounts. 
 - Job descriptions will be hosted on our website.
 - additional verification to be implemented in the user page
+- individual question page to have background colors for accepted/rejected answers
