@@ -224,8 +224,8 @@ Time: 11:25 - 12:00
 * Who was there: Everyone
 * Subject: review sprint 3 grading
 
-Start time: 11:40
-End time:12:20
+ Start time: 11:40
+ End time: 12:20
 Topic discussed:
 - code quality improvement,
 - making sure all commits are referenced
@@ -244,3 +244,14 @@ Topic discussed:
 - Restricting the amount of users that can be accepted or rejected task to Michael
 - possible external user page assigned to Georgik
 - attempt to work on the notification system by Dmitry
+
+## March 19th
+
+* Who was there: * Who was there: Dmitry, Vineet, Pierre, Panorea, Suzanne, Georgik, Michael (Kevin had a ceremony to attend)
+* Subject: finalizing Sprint 4 tasks, last-minute adjustments  
+* Start time: 13:30
+* End time: 14:00
+
+- 3 user types, user, company and admin. Admin can create and approve company accounts. 
+- Job descriptions will be hosted on our website.
+- additional verification to be implemented in the user page
