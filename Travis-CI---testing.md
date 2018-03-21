@@ -3,7 +3,6 @@
 #### New dependencies
 
 * mocha
-* chai
 
 #### File modifications
 
@@ -15,7 +14,7 @@
   },
 
 ## Syntax
-
+To start testing, use command ''npm test''
 ```
 it('New user saved to test database', function(done) {
       var testName = testUser({
@@ -89,39 +88,6 @@ The above is testing whether we are able to update the questions in the database
 ```
 The code above is to test whether we can successfully delete a question from the database.
 
-
-For testing functions, we must first export the functions in the Javascript files by adding
-```
-module.exports = {checkFilled, clear};
-```
-
-This code will export the functions checkFilled and clear. This will allow the spec to grab those functions and tests them using this format. We import these functions by using:
-
-```
-const chai = require('chai');
-var assert = chai.assert;
-var expect = require('chai').expect;
-
-var testing = require('../public/javascripts/question-prompt');
-
-```
-After importing the functions into the spec file, we are not able to test them with the following format:
-
-```
-describe('The functions in question-propmpt', function() {
-
-    it('Verify function checkFilled', function(){
-
-        expect(testing.checkFilled).to.be.a('function');
-    });
-
-    it('Verify function clear', function(){
-
-        expect(testing.clear).to.be.a('function');
-    });
-
-});
-```
 
 Travis CI will automatically run the tests under /tests directory with the proper formatting. 
 
