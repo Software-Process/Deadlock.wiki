@@ -256,3 +256,16 @@ Topic discussed:
 - Job descriptions will be hosted on our website.
 - additional verification to be implemented in the user page
 - individual question page to have background colors for accepted/rejected answers
+
+## March 21th
+
+* Who was there: The whole team
+* Subject: more last-minute adjustments, workflow for the rest of the day.
+* Start time: 10:00
+* End time: 10:30
+
+
+- stand-alone tasks, such as diagram or documenting can be done until the deadline.
+- all feature implementation should end at 21:00 
+- all issues should be closed at midnight, except last-minute bugs that cannot be fixed due to timing constraints.
+- all acceptance testing should be done as soon as the user stories are complete, to allow time for debugging if necessary
