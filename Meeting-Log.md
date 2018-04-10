@@ -279,34 +279,34 @@ Topic discussed:
 
 - Final tasks:
 
-Kevin - Linting
-Suzanne - Linting help
-Suzanne/Vineet/Panorea - finish testing
-Michael - bug fixes (arrows, color of tegs)
-Pierre - finish acceptance testing
-George - sorting, picture
-Dmitry - Linting help, notifications, general testing
+- Kevin - Linting
+- Suzanne - Linting help
+- Suzanne/Vineet/Panorea - finish testing
+- Michael - bug fixes (arrows, color of tegs)
+- Pierre - finish acceptance testing
+- George - sorting, picture
+- Dmitry - Linting help, notifications, general testing
 
 - Report
 
-Michael - architecture (switch to MVC)
-Vineet - design pattern (switch to Observer), Code style
-Panorea - Infrastructure (why use the framework)
-Dmitry - Infrastructure (why didnt use alternatives), CI
-Georgik - Velocity, adding standalone tasks
-Kevin - Naming convention
-Suzanne - Unit tests
-Pierre - Acceptance tests
+- Michael - architecture (switch to MVC)
+- Vineet - design pattern (switch to Observer), Code style
+- Panorea - Infrastructure (why use the framework)
+- Dmitry - Infrastructure (why didnt use alternatives), CI
+- Georgik - Velocity, adding standalone tasks
+- Kevin - Naming convention
+- Suzanne - Unit tests
+- Pierre - Acceptance tests
 
 - Presentation
 
-George, Pierre - Purpose, how to make money, how is it safe...
-Dmitry - Framework
-Suzanne - testing, user story (tags)
-Vineet - user story (tags)
-Kevin - lesson learned
-Michael - Architecture
-Panorea - Summary
+- George, Pierre - Purpose, how to make money, how is it safe...
+- Dmitry - Framework
+- Suzanne - testing, user story (tags)
+- Vineet - user story (tags)
+- Kevin - lesson learned
+- Michael - Architecture
+- Panorea - Summary
 
 
 
