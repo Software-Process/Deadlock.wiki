@@ -269,3 +269,44 @@ Topic discussed:
 - all feature implementation should end at 21:00 
 - all issues should be closed at midnight, except last-minute bugs that cannot be fixed due to timing constraints.
 - all acceptance testing should be done as soon as the user stories are complete, to allow time for debugging if necessary
+
+## April 9th
+
+* Who was there: The whole team
+* Subject: Project report and presentation
+* Start time: 15:30
+* End time: 17:00
+
+- Final tasks:
+
+Kevin - Linting
+Suzanne - Linting help
+Suzanne/Vineet/Panorea - finish testing
+Michael - bug fixes (arrows, color of tegs)
+Pierre - finish acceptance testing
+George - sorting, picture
+Dmitry - Linting help, notifications, general testing
+
+- Report
+
+Michael - architecture (switch to MVC)
+Vineet - design pattern (switch to Observer), Code style
+Panorea - Infrastructure (why use the framework)
+Dmitry - Infrastructure (why didnt use alternatives), CI
+Georgik - Velocity, adding standalone tasks
+Kevin - Naming convention
+Suzanne - Unit tests
+Pierre - Acceptance tests
+
+- Presentation
+
+George, Pierre - Purpose, how to make money, how is it safe...
+Dmitry - Framework
+Suzanne - testing, user story (tags)
+Vineet - user story (tags)
+Kevin - lesson learned
+Michael - Architecture
+Panorea - Summary
+
+
+
