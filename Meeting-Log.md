@@ -277,7 +277,7 @@ Topic discussed:
 * Start time: 15:30
 * End time: 17:00
 
-- Final tasks:
+## Final tasks:
 
 - Kevin - Linting
 - Suzanne - Linting help
@@ -287,7 +287,7 @@ Topic discussed:
 - George - sorting, picture
 - Dmitry - Linting help, notifications, general testing
 
-- Report
+## Report
 
 - Michael - architecture (switch to MVC)
 - Vineet - design pattern (switch to Observer), Code style
@@ -298,7 +298,7 @@ Topic discussed:
 - Suzanne - Unit tests
 - Pierre - Acceptance tests
 
-- Presentation
+## Presentation
 
 - George, Pierre - Purpose, how to make money, how is it safe...
 - Dmitry - Framework
