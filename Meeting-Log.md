@@ -300,7 +300,7 @@ Topic discussed:
 
 ### Presentation
 
-- George, Pierre - Purpose, how to make money, how is it safe...
+- Georgik, Pierre - Purpose, how to make money, how is it safe...
 - Dmitry - Framework
 - Suzanne - testing, user story (tags)
 - Vineet - user story (tags)
