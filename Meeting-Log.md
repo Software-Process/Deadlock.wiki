@@ -294,7 +294,7 @@ Topic discussed:
 - Panorea - Infrastructure (why use the framework)
 - Dmitry - Infrastructure (why didnt use alternatives), CI
 - Georgik - Velocity, adding standalone tasks
-- Kevin - Naming convention
+- Kevin - Naming convention, static analysis
 - Suzanne - Unit tests
 - Pierre - Acceptance tests
 
