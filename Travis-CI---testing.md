@@ -3,7 +3,7 @@
 #### New dependencies
 
 * mocha
-*chai
+* chai
 
 #### File modifications
 
