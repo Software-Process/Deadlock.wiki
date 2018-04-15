@@ -3,6 +3,7 @@
 #### New dependencies
 
 * mocha
+*chai
 
 #### File modifications
 
@@ -16,31 +17,41 @@
 ## Syntax
 To start testing, use command ''npm test''
 ```
-it('New user saved to test database', function(done) {
-      var testName = testUser({
-        _id: '5a9a2faaed11053a7c92964d',
-        userName: 'soenClass',
-        password: 'soen341',
-        biography: 'This is the user for the 341 class',
+it('New company saved to test database without being approved', function(done) {
+      var testCompanyExample = testCompanyAccount({
+        username: 'Company username',
+        email: 'company123@gmail.com',
+        admin: "",
+        company: "no",
+        picture: 1,
+        bannerColor: '#116CF6'
       });
- 
-      testName.save(done);
+
+      testCompanyExample.save(done);
     });
 ```
 
-The above sends a properly-formatted request to the server. On success (if the received status code matches), the test shows as successful, on failure is reports the code expected (hardcoded), and the code received. 
+The above is a unit test is testing the ability to create and save a company into the database. 
 
 ```
-it('Should retrieve username from test database', function(done) {
-      testUser.find({userName: 'soenClass'}, (err, name) => {
-        if(err) {throw err;}
-        if(name.length === 0) {throw new Error('No data!');}
-        done();
-      });
-    });
+it('Should retrieve a company from test database', function(done) {
+            testCompanyAccount.findById(companyID)
+            .exec()
+            .then(function(doc){
+                //Asserting that the question has been successfully saved to the database
+                expect(doc.picture).to.equal(1);
+                done();
+            })
+            .catch(function(err){
+                console.log(err);
+                res.status(500).json({
+                    error:err
+                });
+            });
+        });
 ```
 
-The above syntax is used for post requests, sending a json object in a post request and checking the answer. 
+The above syntax is used for get requests, retrieving the question from the database.
 
 ```
  it('Dont save incorrect title format to database', function(done) {
@@ -57,41 +68,66 @@ The above syntax is used for post requests, sending a json object in a post requ
 The above is to prevent the ability to send wrongly formatted questions to the database.
 
 ```
- it('Able to update title from the test database', function(done) {
-      var oldTitle = {title: 'This is a title'};
-      var newTitle = {title: 'This is a new title'};
-
-      questionTest.update(oldTitle, newTitle, (err, name) => {
-        if(err) {throw err;}
-        if(name.length === 0) {throw new Error('No data!');}
-        done();
-      });
-    });
+ it('Able to approve the company', function(done) {
+            testCompanyAccount.update({_id : companyID}, {$set : {'company' : 'yes'}})
+            .exec()
+            .then(function(doc) {
+                //Assert that the company has successfully updated
+                testCompanyAccount.findById(companyID)
+                .exec()
+                .then(function(doc1) {
+                    expect(doc1.company).to.equal("yes");
+                    done();
+                })
+                .catch(function(err) {
+                    console.log(err);
+                    res.status(500).json({
+                        error:err
+                    });
+                });
+            })
+            .catch(function(err) {
+                console.log(err)
+                res.status(500).json({error:err})
+            })
+        });
 ```
-The above is testing whether we are able to update the questions in the database for example a new title.
-
-```
- it('Should delete data from the test database', function(done) {
-      var testName = questionTest({
-        _id: '5a9a2faaed11053a7c92964d',
-        title: 'This is a new title',
-        text: 'Hello',
-        author: 'Peter',
-        date : '2018-08-08',
-      });
-      questionTest.deleteOne(testName, (err, name) => {
-        if(err) {throw err;}
-        if(name.length === 0) {throw new Error('No data!');}
-        done();
-      });
-    });
-```
-The code above is to test whether we can successfully delete a question from the database.
-
+The above is testing whether we are able to update the values in a schema. For example, this one approves the company.
 
 Travis CI will automatically run the tests under /tests directory with the proper formatting. 
 
+To test functions, we first have to export them. For example, below is the code used to export a function called getPropertyWithTag.
 
+```
+module.exports = {router,getPropertyWithTag};
+```
+It is then imported into the Spec file where the function will be tested.
 
+```
+const mongoose = require('mongoose');
+const Schema = mongoose.Schema;
+var expect = require('chai').expect;
+var testing = require('../routes/question');
+```
 
+Below is the code to assert the function with different inputs. This is to ensure the proper behavior of the function when it is called.
+```
+describe('The functions in question', function() {	
+    it('Verify function getPropertyWithTag with tag C++', function(){	
+        expect(testing.getPropertyWithTag('C++')).to.equal('tagCPlusPlus');	
+    });
+    
+    it('Verify function getPropertyWithTag with tag C#', function(){	
+        expect(testing.getPropertyWithTag('C#')).to.equal('tagCSharp');	
+    });
+
+    it('Verify function getPropertyWithTag with tag Visual Basic', function(){	
+        expect(testing.getPropertyWithTag('Visual Basic')).to.equal('tagVisualBasic');	
+    });
+
+    it('Verify function getPropertyWithTag with tag Java', function(){	
+       expect(testing.getPropertyWithTag('Java')).to.equal('tagJava');	
+    });	
+});
+```
 
